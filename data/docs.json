@@ -1,0 +1,13 @@
+[
+  {
+    "id": "doc_1",
+    "title": "Billing FAQ",
+    "body": "How invoices, refunds, and credits work."
+  },
+  {
+    "id": "doc_2",
+    "title": "Security Overview",
+    "body": "Access control, audit logs, and data retention."
+  }
+]
+
